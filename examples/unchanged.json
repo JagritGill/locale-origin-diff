@@ -1,0 +1,5 @@
+{
+  "before": {"fr": {"fallback": [], "messages": {"hidden-label": ""}}},
+  "after": {"fr": {"fallback": [], "messages": {"hidden-label": "", "unwatched": "OK"}}},
+  "watch": {"locales": ["fr"], "keys": ["hidden-label", "absent-label"]}
+}

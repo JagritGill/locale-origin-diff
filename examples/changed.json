@@ -1,0 +1,13 @@
+{
+  "before": {
+    "fr-CA": {"fallback": ["fr"], "messages": {"button": "OK", "title": "Accueil"}},
+    "fr": {"fallback": ["en"], "messages": {"button": "OK", "title": "Page d'accueil", "help": "Aide"}},
+    "en": {"fallback": [], "messages": {"note": "Beta"}}
+  },
+  "after": {
+    "fr-CA": {"fallback": ["fr", "en"], "messages": {}},
+    "fr": {"fallback": [], "messages": {"button": "OK", "title": "Page d'accueil", "contact": "Contact"}},
+    "en": {"fallback": [], "messages": {"note": "Beta"}}
+  },
+  "watch": {"locales": ["fr-CA"], "keys": ["help", "title", "button", "note", "contact"]}
+}
